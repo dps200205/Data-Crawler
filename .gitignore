@@ -1,0 +1,8 @@
+# Local browser session and downloaded media
+/.browser_profile/
+/downloads/
+
+# Python runtime and bytecode
+/.venv/
+__pycache__/
+*.py[cod]
