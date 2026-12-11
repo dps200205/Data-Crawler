@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计参考搜集"
+  short_description: "从 ArtStation、Pinterest 与花瓣找参考，缩略图初筛、精选复核和归档"
+  default_prompt: "使用 $find-design-refs 根据我的图片和文字寻找设计参考，并把选中的图片下载到本地。"
